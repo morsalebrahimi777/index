@@ -1,0 +1,22 @@
+[
+  {
+    "title": "HTML & CSS",
+    "description": "Learn to build and style modern websites.",
+    "image": "img/photo_2025-10-22_16-11-27.jpg"
+  },
+  {
+    "title": "JavaScript Basics",
+    "description": "Understand DOM manipulation and interactivity.",
+    "image": "img/photo_2025-10-22_12-00-10.jpg"
+  },
+  {
+    "title": "Responsive Design",
+    "description": "Make your site beautiful on all devices.",
+    "image": "img/photo_2025-10-22_11-59-58.jpg"
+  },
+  {
+    "title": "React.js Introduction",
+    "description": "Create reusable components with React.",
+    "image": "img/photo_2025-10-22_12-00-05.jpg"
+  }
+]
